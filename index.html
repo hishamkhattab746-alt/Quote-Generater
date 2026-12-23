@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">A LITTLE INSPIRATION</p>
+      <h1>Quote Generator</h1>
+      <p class="subtitle">Create an account and get a little inspiration whenever you need it.</p>
+    </section>
+
+    <section class="card" id="signupSection">
+      <h2>Create your account</h2>
+      <p class="card-description">Enter your details to continue.</p>
+
+      <form id="signupForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full name</label>
+          <input type="text" id="name" placeholder="Your name">
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="name@example.com">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="At least 6 characters">
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <button type="submit" class="primary-button">Create account</button>
+        <p class="success-message" id="successMessage"></p>
+      </form>
+    </section>
+
+    <section class="card quote-card hidden" id="quoteSection">
+      <p class="eyebrow">YOUR DAILY INSPIRATION</p>
+      <h2>Here's your quote</h2>
+      <div class="quote-mark">“</div>
+      <p id="quoteText" class="quote-text">Your quote will appear here.</p>
+      <p id="quoteAuthor" class="quote-author"></p>
+      <button type="button" class="primary-button" id="newQuoteButton">New quote</button>
+      <p class="signed-in" id="welcomeMessage"></p>
+    </section>
+
+    <footer>Keep learning. Keep growing.</footer>
+  </main>
+</body>
+</html>
